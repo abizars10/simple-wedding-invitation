@@ -1,5 +1,5 @@
-import groom1Img from "../assets/groom1.png";
-import bride1Img from "../assets/bride1.png";
+import groom1Img from "../assets/groom1.jpg";
+import bride1Img from "../assets/bride1.jpg";
 
 export default function Couple() {
   return (

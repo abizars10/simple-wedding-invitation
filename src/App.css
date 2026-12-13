@@ -2,6 +2,7 @@
 
 :root {
   --animate-spin-slow: spin 3s linear infinite;
+  --color-primary: #d9ae84;
 }
 
 .container {
