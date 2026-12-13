@@ -6,6 +6,7 @@ const Home = lazy(() => import("./components/Home"));
 const AudioPlayer = lazy(() => import("./components/AudioPlayer"));
 const Couple = lazy(() => import("./components/Couple"));
 const Quote = lazy(() => import("./components/Quote"));
+const Event = lazy(() => import("./components/Event"));
 
 function App() {
   const [isCoverOpen, setIsCoverOpen] = useState(false);
@@ -22,6 +23,7 @@ function App() {
       <AudioPlayer isPlaying={isPlaying} setIsPlaying={setIsPlaying} />
       <Couple />
       <Quote />
+      <Event />
     </>
   );
 }
